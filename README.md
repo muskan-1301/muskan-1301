@@ -1,3 +1,5 @@
+<p align="center"><img src="saras-banner.jpg" alt="Decorative illustration of aviation, analytics, photo editing and weather data" width="900"></p>
+
 # Muskan Dawar
 
 B.E. Computer Science and Engineering (Artificial Intelligence and Future Technologies) at Chitkara University. I build applied AI, machine learning, and data engineering projects.
